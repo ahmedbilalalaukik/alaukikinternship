@@ -1958,3 +1958,74 @@ Completed the main API layer of the Employee and Task Management System by imple
 - Use caching where appropriate.
 
 **Technologies Used:** Python, Django, Django REST Framework, Celery, Redis, Celery Beat, Email Backend, SQLite/MySQL, VS Code.     
+
+### Day 39 — Docker, CI/CD and Automation
+
+**Objective:** Understand containerization and CI/CD automation to prepare consistent development and deployment environments for the existing Main Django Project.
+
+**Topics Covered:**
+- Containers and images
+- Dockerfile and Docker Compose
+- Volumes and networking
+- Environment configuration
+- Database container fundamentals
+- Continuous Integration and Continuous Delivery
+- Automated testing in CI
+- Deployment and rollback concepts
+
+**Practical Tasks:**
+- Create a Dockerfile for the Django application.
+- Configure Docker Compose.
+- Understand containers, images, volumes, and networking.
+- Configure environment variables.
+- Configure the required database service.
+- Run the application through Docker Compose.
+- Create a GitHub Actions CI workflow.
+- Automate application tests.
+
+**Project Work:**
+- Containerize the existing Main Django Project.
+- Prepare reproducible development and deployment environments.
+- Configure Docker services and application settings.
+- Automate testing through CI.
+- Document Docker setup and execution instructions.
+
+**Technologies and Tools Used:** Python, Django, Docker, Docker Compose, Git, GitHub, GitHub Actions, SQLite/MySQL, VS Code.
+
+### Day 40 — Live Deployment and Monitoring
+
+**Objective:** Understand production deployment, monitoring, and maintenance of Django applications and publish the first live version of the existing Main Django Project.
+
+**Topics Covered:**
+- Hosting and deployment options
+- Domain and DNS fundamentals
+- HTTPS and TLS certificates
+- Production database setup
+- Static and media hosting
+- Environment secrets
+- Logs and health checks
+- Monitoring and alerts
+- Database backup and restore
+- Troubleshooting deployment failures
+
+**Practical Tasks:**
+- Deploy the existing Django application to a suitable hosting platform.
+- Configure production environment variables.
+- Set up and verify production database connectivity.
+- Configure static and media file hosting.
+- Enable HTTPS and verify API endpoints.
+- Check application logs and health status.
+- Test database backup and recovery procedures.
+- Troubleshoot deployment issues.
+
+**Project Work:**
+- Publish the first live version of the existing Main Django Project.
+- Configure production settings and environment variables.
+- Verify frontend and backend functionality.
+- Configure database connectivity and static files.
+- Enable HTTPS.
+- Perform health checks and review application logs.
+- Prepare backup and recovery procedures.
+- Document deployment and maintenance steps.
+
+**Technologies and Tools Used:** Python, Django, Django REST Framework, Docker, Docker Compose, Render, Git, GitHub, PostgreSQL/MySQL/SQLite, HTTPS/TLS, VS Code.
