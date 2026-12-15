@@ -2030,3 +2030,35 @@ Completed the main API layer of the Employee and Task Management System by imple
 - Document deployment and maintenance steps.
 
 **Technologies and Tools Used:** Python, Django, Django REST Framework, Docker, Docker Compose, Render, Git, GitHub, PostgreSQL/MySQL/SQLite, HTTPS/TLS, VS Code.
+### Day 41 — Complete Business Logic and Permissions
+
+**Objective:** Complete business logic, role-based workflows, and permission management in the existing Django Employee and Task Management System.
+
+**Topics Covered:**
+- Business rule validation
+- Role-based workflows
+- Audit trails
+- Task assignment and status transitions
+- Deadline and reminder logic
+- Error handling and edge cases
+
+**Practical Tasks:**
+- Complete remaining project workflows.
+- Implement business rule validation.
+- Test employee, manager, and admin permissions.
+- Verify role-based access restrictions.
+- Complete task assignment and status transitions.
+- Add audit information where appropriate.
+- Implement deadline and reminder logic.
+- Handle errors and edge cases.
+
+**Project Work:**
+- Complete all core business features.
+- Strengthen business rule validation.
+- Improve role-based access control.
+- Complete employee, project, and task workflows.
+- Implement audit information.
+- Improve deadline and reminder functionality.
+- Test complete application workflows.
+
+**Technologies Used:** Python, Django, Django REST Framework, Django ORM, Django Authentication, RBAC, JavaScript, HTML5, CSS3, Bootstrap, SQLite/MySQL, VS Code.
